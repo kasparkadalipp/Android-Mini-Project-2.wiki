@@ -41,7 +41,7 @@ A button, which when clicked, will take open the Wikipedia page of the PoI in th
 
 :x: Hitting back button after opening the browser should bring the user back to the app with the markers still visible
 
-:x: The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
+✅ The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
 
 
 Permissions handling. The app should take care of proper permissions management:
