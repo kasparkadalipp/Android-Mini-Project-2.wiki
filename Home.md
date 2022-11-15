@@ -8,7 +8,7 @@ Tasks
 
 ✅  The user's current location should be visible on the map as a blue dot. Either draw your own circle or use built-in features of Maps library
 
-:x: Each time the user location changes, the app should make a web request to find out what PoIs are near the user
+🚧 : Each time the user location changes, the app should make a web request to find out what PoIs are near the user
 
 ✅ Use MediaWiki's Geosearch module / API, which allows to query for Wikipedia pages based on coordinates. The PoI-s will be shown as markers on the map (read more about markers below)
 The base URL for this API is https://en.wikipedia.org/w/api.php
