@@ -52,7 +52,7 @@ Minimum necessary info to display:
 
 * ❌  Hitting back button after opening the browser should bring the user back to the app with the markers still visible
 
-✅ The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
+* ✅ The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
 
 
 ## Other requirements: User Experience
