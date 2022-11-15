@@ -45,9 +45,8 @@ A button, which when clicked, will take open the Wikipedia page of the PoI in th
 
 :x: The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
 
-:x: Permissions handling
 
-:x: The app should take care of proper permissions management:
+Permissions handling. The app should take care of proper permissions management:
 
 🚧 Ask the user for required permissions, and proceed with the main app logic once granted, or tell the user that parts of the app cannot work when permissions are missing
 
