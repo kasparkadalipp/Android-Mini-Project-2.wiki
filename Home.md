@@ -26,7 +26,7 @@ For each PoI, the request should obtain:
 
 ✅ The PoI request should be limited to searching within radius of 500m of the given coordinates and limit to max 10 results
 
-:x: For each Wiki Page, a marker should be shown on the map
+✅ For each Wiki Page, a marker should be shown on the map
 
 :x: If the user moves and the set of PoIs returned by the web request changes, old markers from the map should be cleared/updated to only show the new PoI near the user
 
