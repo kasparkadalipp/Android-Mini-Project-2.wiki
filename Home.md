@@ -48,11 +48,11 @@ A button, which when clicked, will take open the Wikipedia page of the PoI in th
 
 Permissions handling. The app should take care of proper permissions management:
 
-🚧 Ask the user for required permissions, and proceed with the main app logic once granted, or tell the user that parts of the app cannot work when permissions are missing
+✅  Ask the user for required permissions, and proceed with the main app logic once granted, or tell the user that parts of the app cannot work when permissions are missing
 
-🚧 Checking and requesting Location to be turned on
+✅  Checking and requesting Location to be turned on
 
-🚧 The app should notify the user if they have not enabled location and ask them to do it.
+✅  The app should notify the user if they have not enabled location and ask them to do it.
 
 🚧 Avoiding crashes and inconsistencies
 
