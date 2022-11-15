@@ -6,9 +6,11 @@
 
 ✅ The app should listen to location updates
 
-✅ Location updates should be requested at interval of 5s
+* ✅ Location updates should be requested at interval of 5s
 
-✅ The user's current location should be visible on the map as a blue dot. Either draw your own circle or use built-in features of Maps library
+✅ The user's current location should be visible on the map as a blue dot.
+
+* ✅ Either draw your own circle or use built-in features of Maps library
 
 ✅ Each time the user location changes, the app should make a web request to find out what PoIs are near the user
 
