@@ -6,9 +6,9 @@ Tasks
 
 ✅ Location updates should be requested at interval of 5s
 
-✅  The user's current location should be visible on the map as a blue dot. Either draw your own circle or use built-in features of Maps library
+✅ The user's current location should be visible on the map as a blue dot. Either draw your own circle or use built-in features of Maps library
 
-✅  : Each time the user location changes, the app should make a web request to find out what PoIs are near the user
+✅ Each time the user location changes, the app should make a web request to find out what PoIs are near the user
 
 ✅ Use MediaWiki's Geosearch module / API, which allows to query for Wikipedia pages based on coordinates. The PoI-s will be shown as markers on the map (read more about markers below)
 The base URL for this API is https://en.wikipedia.org/w/api.php
@@ -26,7 +26,7 @@ For each PoI, the request should obtain:
 
 ✅ For each Wiki Page, a marker should be shown on the map
 
-✅   If the user moves and the set of PoIs returned by the web request changes, old markers from the map should be cleared/updated to only show the new PoI near the user
+✅ If the user moves and the set of PoIs returned by the web request changes, old markers from the map should be cleared/updated to only show the new PoI near the user
 
 :x: Clicking on a marker should show the user details about the PoI:
 This info can be shown in some fixed extra UI subsection (e.g. a Fragment, Layout placed alongside the map or hovering above it). An alternative is to place it in a [Pop-up InfoWindow](https://developers.google.com/maps/documentation/android-sdk/infowindows) when the marker is clicked, but it may be more difficult than the 1st option.
@@ -55,4 +55,4 @@ Permissions handling. The app should take care of proper permissions management:
 
 Avoiding crashes and inconsistencies
 
-:x:The app should not crash when Internet is lost or webrequest results
+✅ The app should not crash when Internet is lost or webrequest results
