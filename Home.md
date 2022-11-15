@@ -2,9 +2,9 @@ Tasks
 
 :white_check_mark: The main UI of the app should display a map
 
-:x: The app should listen to location updates
+✅ : The app should listen to location updates
 
-:white_check_mark: Location updates should be requested at interval of 5s
+✅ : Location updates should be requested at interval of 5s
 
 :x: The user's current location should be visible on the map as a blue dot
 
