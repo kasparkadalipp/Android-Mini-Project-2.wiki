@@ -54,6 +54,7 @@ Permissions handling. The app should take care of proper permissions management:
 
 ✅  The app should notify the user if they have not enabled location and ask them to do it.
 
-🚧 Avoiding crashes and inconsistencies
+
+Avoiding crashes and inconsistencies
 
 :x:The app should not crash when Internet is lost or webrequest results
