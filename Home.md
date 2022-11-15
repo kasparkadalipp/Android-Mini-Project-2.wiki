@@ -20,31 +20,41 @@ For each PoI, the request should obtain:
 
 ✅ Description and Name of the PoI
 
-Thumbnail image of the PoI
+✅ Thumbnail image of the PoI
 
-A link to the full wikipedia article of the PoI
+✅ A link to the full wikipedia article of the PoI
 
-The PoI request should be limited to searching within radius of 500m of the given coordinates and limit to max 10 results
+✅ The PoI request should be limited to searching within radius of 500m of the given coordinates and limit to max 10 results
 
-For each Wiki Page, a marker should be shown on the map
+:x: For each Wiki Page, a marker should be shown on the map
 
-If the user moves and the set of PoIs returned by the web request changes, old markers from the map should be cleared/updated to only show the new PoI near the user
+:x: If the user moves and the set of PoIs returned by the web request changes, old markers from the map should be cleared/updated to only show the new PoI near the user
 
-Clicking on a marker should show the user details about the PoI:
+:x: Clicking on a marker should show the user details about the PoI:
 This info can be shown in some fixed extra UI subsection (e.g. a Fragment, Layout placed alongside the map or hovering above it). An alternative is to place it in a [Pop-up InfoWindow](https://developers.google.com/maps/documentation/android-sdk/infowindows) when the marker is clicked, but it may be more difficult than the 1st option.
 
 Minimum necessary info to display:
 
-Name, Description of PoI (as obtained from Web Request response)
-Image of the PoI (if available)
+:x: Name, Description of PoI (as obtained from Web Request response)
+
+:x: Image of the PoI (if available)
 Tip: Use Ion libraries [Image-specific methods for this](https://github.com/koush/ion#load-an-image-into-an-imageview)
 A button, which when clicked, will take open the Wikipedia page of the PoI in the phone's Browser (use Intents)
-Hitting back button after opening the browser should bring the user back to the app with the markers still visible
-The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
+
+:x: Hitting back button after opening the browser should bring the user back to the app with the markers still visible
+
+:x: The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
+
 :x: Permissions handling
+
 :x: The app should take care of proper permissions management:
+
 :x: Ask the user for required permissions, and proceed with the main app logic once granted, or tell the user that parts of the app cannot work when permissions are missing
+
 :x:Checking and requesting Location to be turned on
+
 :x: The app should notify the user if they have not enabled location and ask them to do it.
+
 :x: Avoiding crashes and inconsistencies
+
 :x:The app should not crash when Internet is lost or webrequest results
