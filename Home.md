@@ -12,7 +12,7 @@ Tasks
 
 :x: Each time the user location changes, the app should make a web request to find out what PoIs are near the user
 
-:x: Use MediaWiki's Geosearch module / API, which allows to query for Wikipedia pages based on coordinates. The PoI-s will be shown as markers on the map (read more about markers below)
+✅ Use MediaWiki's Geosearch module / API, which allows to query for Wikipedia pages based on coordinates. The PoI-s will be shown as markers on the map (read more about markers below)
 The base URL for this API is https://en.wikipedia.org/w/api.php
 See tips at bottom of this page and example 3 on [this page](https://www.mediawiki.org/wiki/API:Geosearch) for more details
 
