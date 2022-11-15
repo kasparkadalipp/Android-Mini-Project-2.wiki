@@ -22,7 +22,7 @@ For each PoI, the request should obtain:
 
 ✅ Thumbnail image of the PoI
 
-✅ A link to the full wikipedia article of the PoI
+:x: A link to the full wikipedia article of the PoI
 
 ✅ The PoI request should be limited to searching within radius of 500m of the given coordinates and limit to max 10 results
 
