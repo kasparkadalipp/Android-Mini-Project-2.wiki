@@ -15,16 +15,18 @@
 ## Wikipedia Geosearch Web API
 
 ✅ Use MediaWiki's Geosearch module / API, which allows to query for Wikipedia pages based on coordinates. The PoI-s will be shown as markers on the map (read more about markers below)
-The base URL for this API is https://en.wikipedia.org/w/api.php
-See tips at bottom of this page and example 3 on [this page](https://www.mediawiki.org/wiki/API:Geosearch) for more details
+
+* The base URL for this API is https://en.wikipedia.org/w/api.php
+
+* See tips at bottom of this page and example 3 on [this page](https://www.mediawiki.org/wiki/API:Geosearch) for more details
 
 For each PoI, the request should obtain:
 
-** ✅ Description and Name of the PoI
+* ✅ Description and Name of the PoI
 
-** ✅ Thumbnail image of the PoI
+* ✅ Thumbnail image of the PoI
 
-** ❌ A link to the full wikipedia article of the PoI
+* ❌ A link to the full wikipedia article of the PoI
 
 ✅ The PoI request should be limited to searching within radius of 500m of the given coordinates and limit to max 10 results
 
