@@ -38,7 +38,7 @@ For each PoI, the request should obtain:
 
 * ✅ If the user moves and the set of PoIs returned by the web request changes, old markers from the map should be cleared/updated to only show the new PoI near the user
 
-❌ Clicking on a marker should show the user details about the PoI:
+✅ Clicking on a marker should show the user details about the PoI:
 
 * This info can be shown in some fixed extra UI subsection (e.g. a Fragment, Layout placed alongside the map or hovering above it). An alternative is to place it in a [Pop-up InfoWindow](https://developers.google.com/maps/documentation/android-sdk/infowindows) when the marker is clicked, but it may be more difficult than the 1st option.
 
