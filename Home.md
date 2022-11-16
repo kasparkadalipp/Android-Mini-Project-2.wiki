@@ -44,7 +44,7 @@ For each PoI, the request should obtain:
 
 Minimum necessary info to display:
 
-* ❌ Name, Description of PoI (as obtained from Web Request response)
+* ✅ Name, Description of PoI (as obtained from Web Request response)
 
 * ❌ Image of the PoI (if available) Tip: Use Ion libraries [Image-specific methods for this](https://github.com/koush/ion#load-an-image-into-an-imageview)
 
