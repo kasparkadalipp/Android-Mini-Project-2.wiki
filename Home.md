@@ -28,7 +28,7 @@ For each PoI, the request should obtain:
 
 * ✅ Thumbnail image of the PoI
 
-* ❌ A link to the full wikipedia article of the PoI
+* ✅ A link to the full wikipedia article of the PoI
 
 ✅ The PoI request should be limited to searching within radius of 500m of the given coordinates and limit to max 10 results
 
@@ -46,9 +46,9 @@ Minimum necessary info to display:
 
 * ✅ Name, Description of PoI (as obtained from Web Request response)
 
-* ❌ Image of the PoI (if available) Tip: Use Ion libraries [Image-specific methods for this](https://github.com/koush/ion#load-an-image-into-an-imageview)
+* ✅ Image of the PoI (if available) Tip: Use Ion libraries [Image-specific methods for this](https://github.com/koush/ion#load-an-image-into-an-imageview)
 
-* ❌ A button, which when clicked, will take open the Wikipedia page of the PoI in the phone's Browser (use Intents)
+* ✅ A button, which when clicked, will take open the Wikipedia page of the PoI in the phone's Browser (use Intents)
 
 * ✅  Hitting back button after opening the browser should bring the user back to the app with the markers still visible
 
