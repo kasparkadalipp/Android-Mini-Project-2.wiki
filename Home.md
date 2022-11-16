@@ -50,7 +50,7 @@ Minimum necessary info to display:
 
 * ❌ A button, which when clicked, will take open the Wikipedia page of the PoI in the phone's Browser (use Intents)
 
-* ❌  Hitting back button after opening the browser should bring the user back to the app with the markers still visible
+* ✅  Hitting back button after opening the browser should bring the user back to the app with the markers still visible
 
 * ✅ The last clicked marker (currently selected PoI) should be shown in a different color than the other markers.
 
